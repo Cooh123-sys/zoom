@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="append.css">
+</head>
+<body>
+    <div class="parents">
+        <div class="child">
+
+        </div>
+
+    </div>
+    <button class="add">More circles</button>
+    <script>
+        const parents = document.querySelector(".parents");
+        const addbtn = document.querySelector(".add");
+
+        addbtn.addEventListener("click", ()=>{
+            const newElement = document.createElement("div")
+            newElement.className ="child";
+            parentBox.appendChild(newElement)
+        })
+
+    </script>
+</body>
+</html>
